@@ -2,7 +2,7 @@ _Здесь находятся примеры тестовой документ�
 ***
 
 
-**Пример MindMap** 
+## Пример MindMap [MindMap Wildberries](https://github.com/EkaterinaSoboleva1986/Portfolio/wiki/MindMap)
 
 
 ## Пример чек-листа [Поиск товара на Wildberries](https://github.com/EkaterinaSoboleva1986/Portfolio/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D1%87%D0%B5%D0%BA-%D0%BB%D0%B8%D1%81%D1%82%D0%)
