@@ -22,9 +22,8 @@ GIF |   | 201 (приграничное значение) | 201(пригран�
 </html>
 
 **Входной файл**:  [Pairwise таблица для загрузки Wildberries.txt](https://github.com/EkaterinaSoboleva1986/Portfolio/blob/main/Pairwise%20%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%20wildberries.txt)
-![image](https://user-images.githubusercontent.com/105849606/170449113-0e69294e-192f-495e-aaaa-4e395ef6a147.png)
 
 
-**Результат**: result_wildberries2.txt
+**Результат**: [result_wildberries2.txt](https://github.com/EkaterinaSoboleva1986/Portfolio/blob/main/result_wildberries.pdf)
 
 
