@@ -18,7 +18,7 @@ _Здесь находятся примеры тестовой документ�
 
 ## Пример State Transition [State Transition Wildberries](https://github.com/EkaterinaSoboleva1986/Portfolio/wiki/State-Transition)
 
-## Пример Pairwise
+## Пример Pairwise [Загрузка фото при поиске товара Wildberries](https://github.com/EkaterinaSoboleva1986/Portfolio/wiki/Pairwise)
 
 
 
