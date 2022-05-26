@@ -2,7 +2,7 @@ _Здесь находятся примеры тестовой документ�
 ***
 
 
-**Пример MindMap** 
+**Пример MindMap** https://github.com/EkaterinaSoboleva1986/Portfolio.wiki.git
 
 
 Пример чек-листа
